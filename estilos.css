@@ -1,9 +1,4 @@
-/* ==========================================================
-   estilos.css — Portafolio de Isabel Restrepo
-   Compartido por: index.html, nomina.html, citas-medicas.html
-   ========================================================== */
 
-/* ---------- Variables (cambia aquí colores y fuente) ---------- */
 :root {
   --color-fondo: #e7f7f0;
   --color-superficie: #9d7dda;
@@ -18,7 +13,7 @@
   --radio: 10px;
 }
 
-/* ---------- Base ---------- */
+
 *,
 *::before,
 *::after {
@@ -39,7 +34,7 @@ body {
   background: var(--color-fondo);
 }
 
-/* ---------- Títulos y texto ---------- */
+
 h1 {
   margin: 0 0 2rem;
   font-size: 3.5rem;
@@ -78,7 +73,6 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
-/* ---------- Imagen de perfil (solo la que está directamente en el body) ---------- */
 body > img {
   display: block;
   margin: 0 auto 1.5rem;
@@ -88,7 +82,7 @@ body > img {
   border: 1px solid var(--color-borde);
 }
 
-/* ---------- Menú de navegación ---------- */
+
 nav {
   position: sticky;
   top: 0;
@@ -119,7 +113,7 @@ nav a:hover {
   text-decoration: underline;
 }
 
-/* ---------- Secciones (index) ---------- */
+
 section {
   margin-bottom: 1.5rem;
   padding: 1.5rem;
@@ -139,7 +133,7 @@ section li {
   margin-bottom: 0.4rem;
 }
 
-/* ---------- Video (nomina.html y citas-medicas.html) ---------- */
+
 video {
   display: block;
   max-width: 100%;
@@ -149,7 +143,7 @@ video {
   border-radius: var(--radio);
 }
 
-/* ---------- Botón "Volver a la página principal" ---------- */
+
 body > a {
   display: inline-block;
   margin-top: 1rem;
@@ -166,7 +160,6 @@ body > a:hover {
   background: var(--color-principal-oscuro);
 }
 
-/* ---------- Pie de página ---------- */
 footer {
   margin-top: 2.5rem;
   padding-top: 1.25rem;
