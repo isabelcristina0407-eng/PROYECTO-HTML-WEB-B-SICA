@@ -1,0 +1,213 @@
+/* ==========================================================
+   estilos.css — Portafolio de Isabel Restrepo
+   Compartido por: index.html, nomina.html, citas-medicas.html
+   ========================================================== */
+
+/* ---------- Variables (cambia aquí colores y fuente) ---------- */
+:root {
+  --color-fondo: #e7f7f0;
+  --color-superficie: #9d7dda;
+  --color-texto: rgb(0, 0, 0);
+  --color-texto-suave: #0e0f0f;
+  --color-principal: rgb(0, 0, 0);
+  --color-principal-oscuro: #0b5a54;
+  --color-borde: #64398e;
+
+  --fuente: times, "Times New Roman", serif;
+  --ancho-max: 900px;
+  --radio: 10px;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  font-family: var(--fuente);
+  line-height: 1.6;
+  color: var(--color-texto);
+  background: var(--color-fondo);
+}
+
+/* ---------- Títulos y texto ---------- */
+h1 {
+  margin: 0 0 2rem;
+  font-size: 3.5rem;
+  line-height: 1.25;
+  text-align: center;
+}
+
+h2 {
+  margin: 0 0 1.5rem;
+  font-size: 1.8rem;
+  color: var(--color-principal);
+  text-align: center;
+}
+
+h3 {
+  margin: 1.5rem 0 0.4rem;
+  font-size: 1.50rem;
+}
+
+p {
+  margin: 0 0 1.5rem;
+  font-size: 1.25rem;
+  text-align: justify;
+}
+
+a {
+  color: var(--color-principal);
+}
+
+a:hover {
+  color: var(--color-principal-oscuro);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-principal);
+  outline-offset: 2px;
+}
+
+/* ---------- Imagen de perfil (solo la que está directamente en el body) ---------- */
+body > img {
+  display: block;
+  margin: 0 auto 1.5rem;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radio);
+  border: 1px solid var(--color-borde);
+}
+
+/* ---------- Menú de navegación ---------- */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-size: 1.95rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 0.75rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem 1.25rem;
+  color: var(--color-borde);
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+}
+
+nav a {
+  padding: 1rem 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--color-texto);
+}
+
+nav a:hover {
+  color: var(--color-principal);
+  text-decoration: underline;
+}
+
+/* ---------- Secciones (index) ---------- */
+section {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  scroll-margin-top: 5rem; /* evita que el menú tape el título al navegar */
+}
+
+section ul {
+  margin: 1.5rem 0 0;
+  padding-left: 1.25rem;
+  font-size: 1.25rem;
+}
+
+section li {
+  margin-bottom: 0.4rem;
+}
+
+/* ---------- Video (nomina.html y citas-medicas.html) ---------- */
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto 0;
+  background: #000;
+  border-radius: var(--radio);
+}
+
+/* ---------- Botón "Volver a la página principal" ---------- */
+body > a {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  background: var(--color-principal);
+  border-radius: var(--radio);
+}
+
+body > a:hover {
+  color: #fff;
+  background: var(--color-principal-oscuro);
+}
+
+/* ---------- Pie de página ---------- */
+footer {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--color-texto-fuerte);
+  border-top: 1px solid var(--color-borde);
+}
+
+footer a {
+  display: inline-flex;
+  align-items: center;
+  text-align: center;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+
+footer p {
+  text-align: center;
+  max-width: none;
+}
+
+footer img {
+  vertical-align: middle;
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 600px) {
+  body {
+    padding: 1.25rem 1rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  section {
+    padding: 1.1rem;
+  }
+
+  nav {
+    position: static; /* en pantallas pequeñas el menú no se queda fijo */
+  }
+}
